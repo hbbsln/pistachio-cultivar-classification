@@ -1,0 +1,67 @@
+﻿training,weighting,model,k_nuts_per_cultivar,acc_mean,acc_sd,sens_siirt,spec_kirmizi,mcc,auc,nut_acc,n_test_nuts,n_runs
+public + new,none,RGB+ResNet50+SVM,0,80.467,0.975,75.267,85.667,0.614,0.883,73.667,300.0,5
+public + new,none,RGB+EfficientNetB0+SVM,0,59.5,2.288,19.6,99.4,0.315,0.843,54.267,300.0,5
+public + new,none,RGB+MobileNetV2+SVM,0,58.6,5.654,23.333,93.867,0.24,0.697,53.533,300.0,5
+public + new,none,Fine-tuned MobileNetV2 (new head),0,66.3,4.658,40.067,92.533,0.402,0.794,57.867,300.0,5
+public + new,none,Fine-tuned EfficientNetB0 (new head),0,65.6,1.96,40.267,90.933,0.364,0.778,53.733,300.0,5
+public + new,none,Fine-tuned ResNet50 (new head),0,75.433,7.96,56.067,94.8,0.559,0.887,67.8,300.0,5
+public + new,none,RGB+ResNet50+SVM,6,83.889,1.991,77.917,89.861,0.686,0.923,78.875,288.0,25
+public + new,balanced,RGB+ResNet50+SVM,6,83.889,1.991,77.917,89.861,0.686,0.923,78.875,288.0,25
+new only,-,RGB+ResNet50+SVM,6,79.285,4.721,73.25,85.319,0.595,0.887,73.764,288.0,25
+public + new,none,RGB+EfficientNetB0+SVM,6,80.069,3.813,68.0,92.139,0.628,0.909,74.764,288.0,25
+public + new,balanced,RGB+EfficientNetB0+SVM,6,80.069,3.813,68.0,92.139,0.628,0.909,74.764,288.0,25
+new only,-,RGB+EfficientNetB0+SVM,6,81.576,5.326,75.722,87.431,0.644,0.91,77.0,288.0,25
+public + new,none,RGB+MobileNetV2+SVM,6,78.528,4.726,65.569,91.486,0.597,0.889,72.181,288.0,25
+public + new,balanced,RGB+MobileNetV2+SVM,6,78.528,4.726,65.569,91.486,0.597,0.889,72.181,288.0,25
+new only,-,RGB+MobileNetV2+SVM,6,80.681,4.282,75.083,86.278,0.626,0.903,75.111,288.0,25
+public + new,none,Fine-tuned MobileNetV2 (new head),6,82.34,5.477,77.0,87.681,0.656,0.904,74.333,288.0,25
+public + new,balanced,Fine-tuned MobileNetV2 (new head),6,84.757,6.347,81.708,87.806,0.702,0.927,77.958,288.0,25
+public + new,none,Fine-tuned EfficientNetB0 (new head),6,79.028,5.952,71.819,86.236,0.592,0.867,68.694,288.0,25
+public + new,balanced,Fine-tuned EfficientNetB0 (new head),6,79.889,6.327,74.278,85.5,0.608,0.883,70.361,288.0,25
+public + new,none,Fine-tuned ResNet50 (new head),6,84.736,4.796,79.861,89.611,0.703,0.93,77.722,288.0,25
+public + new,balanced,Fine-tuned ResNet50 (new head),6,86.556,5.171,83.319,89.792,0.738,0.945,80.417,288.0,25
+public + new,none,RGB+ResNet50+SVM,12,87.109,1.162,82.855,91.362,0.746,0.943,83.304,276.0,25
+public + new,balanced,RGB+ResNet50+SVM,12,87.109,1.162,82.855,91.362,0.746,0.943,83.304,276.0,25
+new only,-,RGB+ResNet50+SVM,12,86.384,2.475,83.913,88.855,0.73,0.941,82.217,276.0,25
+public + new,none,RGB+EfficientNetB0+SVM,12,85.884,1.578,79.043,92.725,0.726,0.943,81.333,276.0,25
+public + new,balanced,RGB+EfficientNetB0+SVM,12,85.884,1.578,79.043,92.725,0.726,0.943,81.333,276.0,25
+new only,-,RGB+EfficientNetB0+SVM,12,86.826,1.858,82.159,91.493,0.743,0.952,82.913,276.0,25
+public + new,none,RGB+MobileNetV2+SVM,12,86.043,2.384,79.594,92.493,0.729,0.936,81.319,276.0,25
+public + new,balanced,RGB+MobileNetV2+SVM,12,86.043,2.384,79.594,92.493,0.729,0.936,81.319,276.0,25
+new only,-,RGB+MobileNetV2+SVM,12,87.0,2.282,85.174,88.826,0.743,0.946,82.594,276.0,25
+public + new,none,Fine-tuned MobileNetV2 (new head),12,88.196,3.071,84.087,92.304,0.768,0.952,82.014,276.0,25
+public + new,balanced,Fine-tuned MobileNetV2 (new head),12,90.203,2.395,87.957,92.449,0.807,0.967,85.029,276.0,25
+public + new,none,Fine-tuned EfficientNetB0 (new head),12,84.819,3.061,77.478,92.159,0.707,0.928,76.565,276.0,25
+public + new,balanced,Fine-tuned EfficientNetB0 (new head),12,86.043,2.658,79.217,92.87,0.731,0.941,78.725,276.0,25
+public + new,none,Fine-tuned ResNet50 (new head),12,87.797,3.191,83.435,92.159,0.761,0.951,81.986,276.0,25
+public + new,balanced,Fine-tuned ResNet50 (new head),12,89.514,2.971,86.29,92.739,0.794,0.962,84.391,276.0,25
+public + new,none,RGB+ResNet50+SVM,24,89.905,1.512,86.571,93.238,0.8,0.959,86.46,252.0,25
+public + new,balanced,RGB+ResNet50+SVM,24,89.905,1.512,86.571,93.238,0.8,0.959,86.46,252.0,25
+new only,-,RGB+ResNet50+SVM,24,89.468,1.501,87.254,91.683,0.791,0.966,85.619,252.0,25
+public + new,none,RGB+EfficientNetB0+SVM,24,90.587,1.67,87.651,93.524,0.814,0.969,87.127,252.0,25
+public + new,balanced,RGB+EfficientNetB0+SVM,24,90.587,1.67,87.651,93.524,0.814,0.969,87.127,252.0,25
+new only,-,RGB+EfficientNetB0+SVM,24,91.063,1.669,88.016,94.111,0.824,0.976,87.889,252.0,25
+public + new,none,RGB+MobileNetV2+SVM,24,90.095,1.76,87.476,92.714,0.804,0.959,86.095,252.0,25
+public + new,balanced,RGB+MobileNetV2+SVM,24,90.095,1.76,87.476,92.714,0.804,0.959,86.095,252.0,25
+new only,-,RGB+MobileNetV2+SVM,24,91.0,1.692,89.667,92.333,0.821,0.968,87.603,252.0,25
+public + new,none,Fine-tuned MobileNetV2 (new head),24,91.762,1.684,89.794,93.73,0.837,0.977,87.286,252.0,25
+public + new,balanced,Fine-tuned MobileNetV2 (new head),24,92.278,1.682,90.937,93.619,0.847,0.981,88.492,252.0,25
+public + new,none,Fine-tuned EfficientNetB0 (new head),24,89.841,1.668,85.397,94.286,0.8,0.963,84.222,252.0,25
+public + new,balanced,Fine-tuned EfficientNetB0 (new head),24,90.563,1.657,86.286,94.841,0.815,0.969,85.46,252.0,25
+public + new,none,Fine-tuned ResNet50 (new head),24,91.659,2.764,89.397,93.921,0.835,0.972,87.508,252.0,25
+public + new,balanced,Fine-tuned ResNet50 (new head),24,92.341,2.528,90.508,94.175,0.848,0.977,88.587,252.0,25
+public + new,none,RGB+ResNet50+SVM,48,91.657,1.475,88.333,94.98,0.836,0.972,88.784,204.0,25
+public + new,balanced,RGB+ResNet50+SVM,48,91.657,1.475,88.333,94.98,0.836,0.972,88.784,204.0,25
+new only,-,RGB+ResNet50+SVM,48,91.706,1.357,89.588,93.824,0.836,0.977,88.373,204.0,25
+public + new,none,RGB+EfficientNetB0+SVM,48,93.196,1.701,91.647,94.745,0.865,0.98,90.098,204.0,25
+public + new,balanced,RGB+EfficientNetB0+SVM,48,93.196,1.701,91.647,94.745,0.865,0.98,90.098,204.0,25
+new only,-,RGB+EfficientNetB0+SVM,48,93.255,1.892,91.843,94.667,0.866,0.983,90.765,204.0,25
+public + new,none,RGB+MobileNetV2+SVM,48,93.784,1.096,92.314,95.255,0.877,0.976,91.157,204.0,25
+public + new,balanced,RGB+MobileNetV2+SVM,48,93.784,1.096,92.314,95.255,0.877,0.976,91.157,204.0,25
+new only,-,RGB+MobileNetV2+SVM,48,93.098,1.398,92.549,93.647,0.863,0.978,90.353,204.0,25
+public + new,none,Fine-tuned MobileNetV2 (new head),48,94.118,1.232,93.078,95.157,0.883,0.987,91.039,204.0,25
+public + new,balanced,Fine-tuned MobileNetV2 (new head),48,94.118,1.087,93.353,94.882,0.883,0.988,91.314,204.0,25
+public + new,none,Fine-tuned EfficientNetB0 (new head),48,92.578,1.538,89.824,95.333,0.854,0.979,88.137,204.0,25
+public + new,balanced,Fine-tuned EfficientNetB0 (new head),48,92.824,1.631,90.471,95.176,0.858,0.981,88.353,204.0,25
+public + new,none,Fine-tuned ResNet50 (new head),48,94.147,2.21,92.745,95.549,0.884,0.986,91.294,204.0,25
+public + new,balanced,Fine-tuned ResNet50 (new head),48,94.52,1.87,93.471,95.569,0.891,0.988,91.863,204.0,25

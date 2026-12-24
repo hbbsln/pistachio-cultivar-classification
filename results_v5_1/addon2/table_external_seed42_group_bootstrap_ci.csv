@@ -1,0 +1,41 @@
+set,model,seed,acc_%,ci95_low_%,ci95_high_%,n_images,n_nuts
+masked,Fine-tuned EfficientNetB0,42,57.5,52.167,62.833,600,300
+masked,Fine-tuned MobileNetV2,42,59.0,53.5,64.167,600,300
+masked,Fine-tuned ResNet50,42,79.333,75.5,83.167,600,300
+masked,Grayscale+EfficientNetB0+SVM,42,55.167,49.667,60.337,600,300
+masked,Grayscale+MobileNetV2+SVM,42,64.667,59.667,69.504,600,300
+masked,Grayscale+ResNet50+SVM,42,67.333,62.0,72.171,600,300
+masked,RGB+EfficientNetB0+SVM,42,58.833,53.5,64.167,600,300
+masked,RGB+EfficientNetB0+SVM + augmentation,42,58.833,53.5,64.167,600,300
+masked,RGB+MobileNetV2+SVM,42,55.167,49.833,60.833,600,300
+masked,RGB+ResNet50+SVM,42,79.833,75.667,84.167,600,300
+raw,Fine-tuned EfficientNetB0,42,56.833,51.667,62.004,600,300
+raw,Fine-tuned MobileNetV2,42,55.5,50.329,60.833,600,300
+raw,Fine-tuned ResNet50,42,77.667,74.162,81.167,600,300
+raw,Grayscale+EfficientNetB0+SVM,42,49.833,44.167,55.5,600,300
+raw,Grayscale+MobileNetV2+SVM,42,50.333,44.833,56.0,600,300
+raw,Grayscale+ResNet50+SVM,42,54.333,49.162,59.671,600,300
+raw,RGB+EfficientNetB0+SVM,42,49.333,43.667,54.833,600,300
+raw,RGB+EfficientNetB0+SVM + augmentation,42,49.833,44.167,55.5,600,300
+raw,RGB+MobileNetV2+SVM,42,50.0,44.333,55.667,600,300
+raw,RGB+ResNet50+SVM,42,50.0,44.333,55.667,600,300
+touching,Fine-tuned EfficientNetB0,42,76.316,60.526,89.474,38,38
+touching,Fine-tuned MobileNetV2,42,63.158,47.368,78.947,38,38
+touching,Fine-tuned ResNet50,42,76.316,63.158,89.474,38,38
+touching,Grayscale+EfficientNetB0+SVM,42,39.474,23.684,55.263,38,38
+touching,Grayscale+MobileNetV2+SVM,42,63.158,47.368,78.947,38,38
+touching,Grayscale+ResNet50+SVM,42,63.158,47.368,78.947,38,38
+touching,RGB+EfficientNetB0+SVM,42,36.842,21.053,52.632,38,38
+touching,RGB+EfficientNetB0+SVM + augmentation,42,36.842,21.053,52.632,38,38
+touching,RGB+MobileNetV2+SVM,42,36.842,21.053,52.632,38,38
+touching,RGB+ResNet50+SVM,42,63.158,47.368,78.947,38,38
+white_bg,Fine-tuned EfficientNetB0,42,53.333,40.0,66.667,60,60
+white_bg,Fine-tuned MobileNetV2,42,65.0,51.667,76.667,60,60
+white_bg,Fine-tuned ResNet50,42,63.333,51.667,75.0,60,60
+white_bg,Grayscale+EfficientNetB0+SVM,42,46.667,35.0,60.0,60,60
+white_bg,Grayscale+MobileNetV2+SVM,42,50.0,36.667,63.333,60,60
+white_bg,Grayscale+ResNet50+SVM,42,46.667,35.0,58.333,60,60
+white_bg,RGB+EfficientNetB0+SVM,42,56.667,43.333,70.0,60,60
+white_bg,RGB+EfficientNetB0+SVM + augmentation,42,50.0,36.667,63.333,60,60
+white_bg,RGB+MobileNetV2+SVM,42,50.0,36.667,63.333,60,60
+white_bg,RGB+ResNet50+SVM,42,51.667,38.333,65.0,60,60

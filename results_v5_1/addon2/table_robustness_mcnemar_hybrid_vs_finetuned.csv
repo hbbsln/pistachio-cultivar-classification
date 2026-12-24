@@ -1,0 +1,103 @@
+﻿hybrid,cnn,perturbation,n,hybrid_acc_%,cnn_acc_%,diff_pp,hybrid_only_correct,cnn_only_correct,p_exact,p_holm
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Original,1600,98.5625,99.625,-1.0625,4,21,0.0009,0.0209
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Brightness −40 %,1600,96.375,99.375,-3.0,8,56,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Brightness −20 %,1600,97.8125,99.625,-1.8125,4,33,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Brightness +20 %,1600,95.0625,97.0,-1.9375,29,60,0.0013,0.028
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Brightness +40 %,1600,78.0625,79.625,-1.5625,183,208,0.2248,1.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Contrast −30 %,1600,96.75,99.0625,-2.3125,13,50,0.0,0.0001
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Contrast +30 %,1600,92.6875,96.5,-3.8125,33,94,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,"Warm color cast (R+10 %, B−10 %)",1600,97.625,97.1875,0.4375,34,27,0.4426,1.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,"Cool color cast (R−10 %, B+10 %)",1600,94.5625,72.125,22.4375,385,26,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Gaussian blur (σ = 1 px),1600,90.1875,93.125,-2.9375,61,108,0.0004,0.0093
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Gaussian blur (σ = 2 px),1600,60.4375,62.5625,-2.125,35,69,0.0011,0.0244
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Gaussian noise (σ = 10),1600,50.375,43.25,7.125,127,13,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,JPEG quality 30,1600,73.5,65.0,8.5,193,57,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Rotation 90°,1600,93.4375,96.5,-3.0625,36,85,0.0,0.0003
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Rotation 180°,1600,99.0,99.5625,-0.5625,5,14,0.0636,0.6357
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,Gray background (128),1600,92.6875,98.5,-5.8125,20,113,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned MobileNetV2,White background (255),1600,91.25,82.75,8.5,244,108,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Original,1600,98.5625,99.125,-0.5625,14,23,0.1877,1.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Brightness −40 %,1600,96.375,98.3125,-1.9375,22,53,0.0004,0.0108
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Brightness −20 %,1600,97.8125,98.6875,-0.875,18,32,0.0649,0.6357
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Brightness +20 %,1600,95.0625,96.8125,-1.75,30,58,0.0037,0.0712
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Brightness +40 %,1600,78.0625,78.9375,-0.875,202,216,0.5249,1.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Contrast −30 %,1600,96.75,97.9375,-1.1875,24,43,0.0271,0.4068
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Contrast +30 %,1600,92.6875,95.3125,-2.625,45,87,0.0003,0.0084
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,"Warm color cast (R+10 %, B−10 %)",1600,97.625,96.4375,1.1875,48,29,0.0395,0.4804
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,"Cool color cast (R−10 %, B+10 %)",1600,94.5625,84.4375,10.125,201,39,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Gaussian blur (σ = 1 px),1600,90.1875,97.375,-7.1875,26,141,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Gaussian blur (σ = 2 px),1600,60.4375,62.0,-1.5625,32,57,0.0105,0.1793
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Gaussian noise (σ = 10),1600,50.375,54.8125,-4.4375,528,599,0.037,0.4804
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,JPEG quality 30,1600,73.5,77.5625,-4.0625,102,167,0.0001,0.0024
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Rotation 90°,1600,93.4375,97.75,-4.3125,26,95,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Rotation 180°,1600,99.0,99.0625,-0.0625,9,10,1.0,1.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,Gray background (128),1600,92.6875,90.25,2.4375,151,112,0.0189,0.3032
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned EfficientNetB0,White background (255),1600,91.25,76.75,14.5,337,105,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Original,1600,98.5625,99.375,-0.8125,9,22,0.0294,0.4123
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Brightness −40 %,1600,96.375,97.5625,-1.1875,28,47,0.037,0.4804
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Brightness −20 %,1600,97.8125,99.125,-1.3125,11,32,0.0019,0.0383
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Brightness +20 %,1600,95.0625,95.625,-0.5625,56,65,0.4672,1.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Brightness +40 %,1600,78.0625,75.5625,2.5,255,215,0.0719,0.6357
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Contrast −30 %,1600,96.75,98.8125,-2.0625,15,48,0.0,0.0011
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Contrast +30 %,1600,92.6875,94.0,-1.3125,80,101,0.1369,0.9583
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,"Warm color cast (R+10 %, B−10 %)",1600,97.625,89.1875,8.4375,146,11,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,"Cool color cast (R−10 %, B+10 %)",1600,94.5625,87.25,7.3125,169,52,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Gaussian blur (σ = 1 px),1600,90.1875,94.6875,-4.5,45,117,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Gaussian blur (σ = 2 px),1600,60.4375,77.75,-17.3125,29,306,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Gaussian noise (σ = 10),1600,50.375,42.875,7.5,131,11,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,JPEG quality 30,1600,73.5,82.125,-8.625,92,230,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Rotation 90°,1600,93.4375,97.125,-3.6875,32,91,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Rotation 180°,1600,99.0,99.8125,-0.8125,3,16,0.0044,0.0797
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,Gray background (128),1600,92.6875,97.6875,-5.0,25,105,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM,Fine-tuned ResNet50,White background (255),1600,91.25,72.8125,18.4375,397,102,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Original,1600,99.125,99.625,-0.5,4,12,0.0768,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Brightness −40 %,1600,97.3125,99.375,-2.0625,7,40,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Brightness −20 %,1600,98.5625,99.625,-1.0625,4,21,0.0009,0.0246
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Brightness +20 %,1600,95.9375,97.0,-1.0625,29,46,0.0639,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Brightness +40 %,1600,82.5625,79.625,2.9375,186,139,0.0106,0.2222
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Contrast −30 %,1600,97.4375,99.0625,-1.625,13,39,0.0004,0.0115
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Contrast +30 %,1600,94.625,96.5,-1.875,33,63,0.0029,0.072
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,"Warm color cast (R+10 %, B−10 %)",1600,97.875,97.1875,0.6875,35,24,0.1925,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,"Cool color cast (R−10 %, B+10 %)",1600,95.8125,72.125,23.6875,400,21,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Gaussian blur (σ = 1 px),1600,90.375,93.125,-2.75,66,110,0.0011,0.0294
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Gaussian blur (σ = 2 px),1600,71.5625,62.5625,9.0,244,100,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Gaussian noise (σ = 10),1600,54.5,43.25,11.25,193,13,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,JPEG quality 30,1600,75.5625,65.0,10.5625,218,49,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Rotation 90°,1600,94.125,96.5,-2.375,34,72,0.0003,0.0083
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Rotation 180°,1600,99.25,99.5625,-0.3125,5,10,0.3018,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,Gray background (128),1600,93.0625,98.5,-5.4375,18,105,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned MobileNetV2,White background (255),1600,93.0625,82.75,10.3125,229,64,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Original,1600,99.125,99.125,0.0,12,12,1.0,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Brightness −40 %,1600,97.3125,98.3125,-1.0,22,38,0.0519,0.9341
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Brightness −20 %,1600,98.5625,98.6875,-0.125,20,22,0.8776,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Brightness +20 %,1600,95.9375,96.8125,-0.875,34,48,0.1507,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Brightness +40 %,1600,82.5625,78.9375,3.625,217,159,0.0032,0.0776
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Contrast −30 %,1600,97.4375,97.9375,-0.5,27,35,0.3742,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Contrast +30 %,1600,94.625,95.3125,-0.6875,52,63,0.3511,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,"Warm color cast (R+10 %, B−10 %)",1600,97.875,96.4375,1.4375,49,26,0.0106,0.2222
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,"Cool color cast (R−10 %, B+10 %)",1600,95.8125,84.4375,11.375,207,25,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Gaussian blur (σ = 1 px),1600,90.375,97.375,-7.0,22,134,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Gaussian blur (σ = 2 px),1600,71.5625,62.0,9.5625,242,89,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Gaussian noise (σ = 10),1600,54.5,54.8125,-0.3125,544,549,0.9037,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,JPEG quality 30,1600,75.5625,77.5625,-2.0,118,150,0.0581,0.9872
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Rotation 90°,1600,94.125,97.75,-3.625,28,86,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Rotation 180°,1600,99.25,99.0625,0.1875,11,8,0.6476,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,Gray background (128),1600,93.0625,90.25,2.8125,140,95,0.004,0.0883
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned EfficientNetB0,White background (255),1600,93.0625,76.75,16.3125,319,58,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Original,1600,99.125,99.375,-0.25,8,12,0.5034,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Brightness −40 %,1600,97.3125,97.5625,-0.25,33,37,0.7202,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Brightness −20 %,1600,98.5625,99.125,-0.5625,12,21,0.1628,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Brightness +20 %,1600,95.9375,95.625,0.3125,53,48,0.6908,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Brightness +40 %,1600,82.5625,75.5625,7.0,247,135,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Contrast −30 %,1600,97.4375,98.8125,-1.375,16,38,0.0038,0.0883
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Contrast +30 %,1600,94.625,94.0,0.625,78,68,0.4565,1.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,"Warm color cast (R+10 %, B−10 %)",1600,97.875,89.1875,8.6875,151,12,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,"Cool color cast (R−10 %, B+10 %)",1600,95.8125,87.25,8.5625,173,36,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Gaussian blur (σ = 1 px),1600,90.375,94.6875,-4.3125,49,118,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Gaussian blur (σ = 2 px),1600,71.5625,77.75,-6.1875,158,257,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Gaussian noise (σ = 10),1600,54.5,42.875,11.625,199,13,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,JPEG quality 30,1600,75.5625,82.125,-6.5625,104,209,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Rotation 90°,1600,94.125,97.125,-3.0,31,79,0.0,0.0002
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Rotation 180°,1600,99.25,99.8125,-0.5625,3,12,0.0352,0.668
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,Gray background (128),1600,93.0625,97.6875,-4.625,31,105,0.0,0.0
+Hybrid RGB+EfficientNetB0+SVM + augmentation,Fine-tuned ResNet50,White background (255),1600,93.0625,72.8125,20.25,374,50,0.0,0.0

@@ -1,0 +1,55 @@
+﻿test,model,k_nuts_per_cultivar,acc_mean,acc_sd,sens_siirt,spec_kirmizi,mcc,auc,n_runs
+A. public only,RGB+ResNet50+SVM,0,81.389,2.88,68.889,93.889,0.65,0.885,5
+A. public only,Grayscale+ResNet50+SVM,0,78.056,2.672,57.778,98.333,0.615,0.874,5
+A. public only,RGB+EfficientNetB0+SVM,0,65.556,4.213,32.222,98.889,0.417,0.862,5
+A. public only,Grayscale+EfficientNetB0+SVM,0,65.0,3.167,30.0,100.0,0.419,0.837,5
+A. public only,RGB+MobileNetV2+SVM,0,51.389,7.082,12.222,90.556,-0.009,0.58,5
+A. public only,Grayscale+MobileNetV2+SVM,0,57.778,1.584,53.889,61.667,0.161,0.615,5
+A. public only,Fine-tuned MobileNetV2,0,63.889,7.733,31.667,96.111,0.379,0.818,5
+A. public only,Fine-tuned EfficientNetB0,0,66.667,5.974,36.667,96.667,0.414,0.862,5
+A. public only,Fine-tuned ResNet50,0,72.222,9.42,48.889,95.556,0.504,0.892,5
+B. public + main external,RGB+ResNet50+SVM,6,81.611,4.094,69.222,94.0,0.659,0.92,25
+C. main external only,RGB+ResNet50+SVM,6,74.611,6.869,68.0,81.222,0.515,0.868,25
+B. public + main external,RGB+EfficientNetB0+SVM,6,75.778,6.71,56.556,95.0,0.57,0.904,25
+C. main external only,RGB+EfficientNetB0+SVM,6,76.222,9.482,62.556,89.889,0.561,0.904,25
+B. public + main external,RGB+MobileNetV2+SVM,6,72.5,7.25,53.333,91.667,0.508,0.86,25
+C. main external only,RGB+MobileNetV2+SVM,6,74.333,7.502,66.444,82.222,0.509,0.884,25
+B. public + main external,Fine-tuned MobileNetV2 (new head),6,80.833,4.483,74.111,87.556,0.634,0.907,25
+B. public + main external,Fine-tuned EfficientNetB0 (new head),6,82.0,6.446,76.889,87.111,0.656,0.923,25
+B. public + main external,Fine-tuned ResNet50 (new head),6,82.222,5.087,71.778,92.667,0.666,0.916,25
+B. public + main external,RGB+ResNet50+SVM,12,83.833,3.352,72.0,95.667,0.7,0.941,25
+C. main external only,RGB+ResNet50+SVM,12,81.5,5.192,75.889,87.111,0.642,0.916,25
+B. public + main external,RGB+EfficientNetB0+SVM,12,82.944,3.939,71.0,94.889,0.683,0.938,25
+C. main external only,RGB+EfficientNetB0+SVM,12,83.389,4.327,74.0,92.778,0.686,0.944,25
+B. public + main external,RGB+MobileNetV2+SVM,12,81.778,4.434,71.556,92.0,0.658,0.921,25
+C. main external only,RGB+MobileNetV2+SVM,12,83.5,4.434,82.444,84.556,0.678,0.929,25
+B. public + main external,Fine-tuned MobileNetV2 (new head),12,85.333,2.921,78.556,92.111,0.716,0.944,25
+B. public + main external,Fine-tuned EfficientNetB0 (new head),12,87.611,3.802,81.0,94.222,0.764,0.962,25
+B. public + main external,Fine-tuned ResNet50 (new head),12,83.722,3.919,73.111,94.333,0.692,0.933,25
+B. public + main external,RGB+ResNet50+SVM,24,86.556,2.362,76.556,96.556,0.747,0.954,25
+C. main external only,RGB+ResNet50+SVM,24,87.167,3.087,84.333,90.0,0.747,0.949,25
+B. public + main external,RGB+EfficientNetB0+SVM,24,88.111,4.11,80.0,96.222,0.776,0.961,25
+C. main external only,RGB+EfficientNetB0+SVM,24,88.833,3.835,82.222,95.444,0.786,0.971,25
+B. public + main external,RGB+MobileNetV2+SVM,24,87.889,3.98,82.889,92.889,0.766,0.958,25
+C. main external only,RGB+MobileNetV2+SVM,24,86.889,3.654,86.222,87.556,0.742,0.954,25
+B. public + main external,Fine-tuned MobileNetV2 (new head),24,89.556,2.723,85.667,93.444,0.796,0.967,25
+B. public + main external,Fine-tuned EfficientNetB0 (new head),24,91.444,3.556,90.222,92.667,0.831,0.975,25
+B. public + main external,Fine-tuned ResNet50 (new head),24,85.333,4.338,76.222,94.444,0.722,0.949,25
+B. public + main external,RGB+ResNet50+SVM,48,88.889,2.044,81.222,96.556,0.788,0.967,25
+C. main external only,RGB+ResNet50+SVM,48,91.389,2.439,89.778,93.0,0.83,0.971,25
+B. public + main external,RGB+EfficientNetB0+SVM,48,92.389,3.677,87.889,96.889,0.853,0.983,25
+C. main external only,RGB+EfficientNetB0+SVM,48,93.333,3.33,90.778,95.889,0.87,0.985,25
+B. public + main external,RGB+MobileNetV2+SVM,48,92.222,2.778,90.111,94.333,0.847,0.98,25
+C. main external only,RGB+MobileNetV2+SVM,48,90.111,2.349,92.778,87.444,0.807,0.974,25
+B. public + main external,Fine-tuned MobileNetV2 (new head),48,92.0,2.513,91.222,92.778,0.842,0.977,25
+B. public + main external,Fine-tuned EfficientNetB0 (new head),48,93.278,2.739,93.778,92.778,0.868,0.981,25
+B. public + main external,Fine-tuned ResNet50 (new head),48,87.611,2.596,80.556,94.667,0.762,0.967,25
+B. public + main external,RGB+ResNet50+SVM,150,91.111,1.242,85.0,97.222,0.829,0.973,5
+C. main external only,RGB+ResNet50+SVM,150,95.833,0.0,94.444,97.222,0.917,0.978,5
+B. public + main external,RGB+EfficientNetB0+SVM,150,96.667,0.761,96.111,97.222,0.933,0.991,5
+C. main external only,RGB+EfficientNetB0+SVM,150,98.611,0.0,100.0,97.222,0.973,0.991,5
+B. public + main external,RGB+MobileNetV2+SVM,150,95.0,0.761,96.111,93.889,0.9,0.986,5
+C. main external only,RGB+MobileNetV2+SVM,150,91.667,0.0,97.222,86.111,0.839,0.98,5
+B. public + main external,Fine-tuned MobileNetV2 (new head),150,95.278,2.324,94.444,96.111,0.907,0.987,5
+B. public + main external,Fine-tuned EfficientNetB0 (new head),150,94.167,3.167,97.222,91.111,0.886,0.991,5
+B. public + main external,Fine-tuned ResNet50 (new head),150,92.5,4.457,88.889,96.111,0.853,0.978,5

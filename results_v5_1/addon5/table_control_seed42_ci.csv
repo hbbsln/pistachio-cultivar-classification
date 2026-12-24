@@ -1,0 +1,19 @@
+test,model,k_nuts_per_cultivar,seed,acc_%,ci95_low_%,ci95_high_%,acc_daylight_%,acc_lamp_%,nut_acc_%,n_images,n_nuts
+A. public only,RGB+ResNet50+SVM,0,42,77.778,66.667,87.5,80.556,75.0,63.889,72,36
+A. public only,Grayscale+ResNet50+SVM,0,42,76.389,63.889,88.889,75.0,77.778,69.444,72,36
+A. public only,RGB+EfficientNetB0+SVM,0,42,68.056,54.167,81.944,61.111,75.0,61.111,72,36
+A. public only,Grayscale+EfficientNetB0+SVM,0,42,62.5,47.222,76.389,58.333,66.667,55.556,72,36
+A. public only,RGB+MobileNetV2+SVM,0,42,48.611,33.333,65.278,44.444,52.778,44.444,72,36
+A. public only,Grayscale+MobileNetV2+SVM,0,42,56.944,43.056,70.833,55.556,58.333,44.444,72,36
+A. public only,Fine-tuned MobileNetV2,0,42,62.5,47.222,77.778,58.333,66.667,58.333,72,36
+A. public only,Fine-tuned EfficientNetB0,0,42,62.5,48.576,76.389,58.333,66.667,55.556,72,36
+A. public only,Fine-tuned ResNet50,0,42,77.778,66.667,87.5,66.667,88.889,63.889,72,36
+B. public + main external,RGB+ResNet50+SVM,150,42,93.056,87.5,98.611,94.444,91.667,86.111,72,36
+C. main external only,RGB+ResNet50+SVM,150,42,95.833,90.278,100.0,97.222,94.444,91.667,72,36
+B. public + main external,RGB+EfficientNetB0+SVM,150,42,97.222,93.056,100.0,97.222,97.222,94.444,72,36
+C. main external only,RGB+EfficientNetB0+SVM,150,42,98.611,95.833,100.0,100.0,97.222,97.222,72,36
+B. public + main external,RGB+MobileNetV2+SVM,150,42,95.833,88.889,100.0,97.222,94.444,94.444,72,36
+C. main external only,RGB+MobileNetV2+SVM,150,42,91.667,83.333,97.257,91.667,91.667,86.111,72,36
+B. public + main external,Fine-tuned MobileNetV2 (new head),150,42,95.833,90.278,100.0,94.444,97.222,91.667,72,36
+B. public + main external,Fine-tuned EfficientNetB0 (new head),150,42,90.278,80.556,97.222,94.444,86.111,86.111,72,36
+B. public + main external,Fine-tuned ResNet50 (new head),150,42,93.056,87.5,98.611,88.889,97.222,86.111,72,36

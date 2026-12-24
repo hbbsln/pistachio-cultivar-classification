@@ -1,0 +1,91 @@
+﻿set,condition,model,acc_mean,acc_sd,bal_acc_mean,sens_siirt_mean,spec_kirmizi_mean,mcc_mean,auc_mean,n,n_seeds
+masked (no calibration),all,Fine-tuned EfficientNetB0,60.267,4.077,60.267,27.6,92.933,0.278,0.771,600,5
+masked (no calibration),daylight,Fine-tuned EfficientNetB0,58.867,6.257,58.867,17.867,99.867,0.298,0.843,300,5
+masked (no calibration),lamp,Fine-tuned EfficientNetB0,61.667,2.646,61.667,37.333,86.0,0.283,0.735,300,5
+masked (no calibration),all,Fine-tuned MobileNetV2,61.7,5.511,61.7,28.533,94.867,0.33,0.8,600,5
+masked (no calibration),daylight,Fine-tuned MobileNetV2,58.533,6.09,58.533,20.0,97.067,0.276,0.787,300,5
+masked (no calibration),lamp,Fine-tuned MobileNetV2,64.867,5.665,64.867,37.067,92.667,0.382,0.829,300,5
+masked (no calibration),all,Fine-tuned ResNet50,74.767,10.935,74.767,55.067,94.467,0.541,0.894,600,5
+masked (no calibration),daylight,Fine-tuned ResNet50,71.133,9.808,71.133,45.333,96.933,0.492,0.888,300,5
+masked (no calibration),lamp,Fine-tuned ResNet50,78.4,12.282,78.4,64.8,92.0,0.6,0.917,300,5
+masked (no calibration),all,Grayscale+EfficientNetB0+SVM,58.3,2.512,58.3,17.533,99.067,0.285,0.803,600,5
+masked (no calibration),daylight,Grayscale+EfficientNetB0+SVM,56.333,1.78,56.333,12.933,99.733,0.254,0.815,300,5
+masked (no calibration),lamp,Grayscale+EfficientNetB0+SVM,60.267,3.394,60.267,22.133,98.4,0.315,0.795,300,5
+masked (no calibration),all,Grayscale+MobileNetV2+SVM,63.333,1.947,63.333,50.733,75.933,0.279,0.709,600,5
+masked (no calibration),daylight,Grayscale+MobileNetV2+SVM,61.933,2.074,61.933,50.667,73.2,0.249,0.711,300,5
+masked (no calibration),lamp,Grayscale+MobileNetV2+SVM,64.733,1.906,64.733,50.8,78.667,0.31,0.703,300,5
+masked (no calibration),all,Grayscale+ResNet50+SVM,70.833,2.418,70.833,48.333,93.333,0.47,0.825,600,5
+masked (no calibration),daylight,Grayscale+ResNet50+SVM,69.533,2.256,69.533,45.867,93.2,0.447,0.8,300,5
+masked (no calibration),lamp,Grayscale+ResNet50+SVM,72.133,2.912,72.133,50.8,93.467,0.494,0.852,300,5
+masked (no calibration),all,RGB+EfficientNetB0+SVM,59.5,2.288,59.5,19.6,99.4,0.315,0.843,600,5
+masked (no calibration),daylight,RGB+EfficientNetB0+SVM,56.4,2.499,56.4,12.933,99.867,0.256,0.849,300,5
+masked (no calibration),lamp,RGB+EfficientNetB0+SVM,62.6,2.1,62.6,26.267,98.933,0.367,0.841,300,5
+masked (no calibration),all,RGB+EfficientNetB0+SVM + augmentation,61.333,2.541,61.333,23.267,99.4,0.349,0.872,600,5
+masked (no calibration),daylight,RGB+EfficientNetB0+SVM + augmentation,58.0,3.136,58.0,16.267,99.733,0.288,0.863,300,5
+masked (no calibration),lamp,RGB+EfficientNetB0+SVM + augmentation,64.667,2.0,64.667,30.267,99.067,0.405,0.886,300,5
+masked (no calibration),all,RGB+MobileNetV2+SVM,58.6,5.654,58.6,23.333,93.867,0.24,0.697,600,5
+masked (no calibration),daylight,RGB+MobileNetV2+SVM,57.867,5.97,57.867,20.4,95.333,0.233,0.735,300,5
+masked (no calibration),lamp,RGB+MobileNetV2+SVM,59.333,5.38,59.333,26.267,92.4,0.248,0.658,300,5
+masked (no calibration),all,RGB+ResNet50+SVM,80.467,0.975,80.467,75.267,85.667,0.614,0.883,600,5
+masked (no calibration),daylight,RGB+ResNet50+SVM,77.6,1.234,77.6,72.8,82.4,0.556,0.856,300,5
+masked (no calibration),lamp,RGB+ResNet50+SVM,83.333,1.434,83.333,77.733,88.933,0.672,0.907,300,5
+masked + global calibration,all,Fine-tuned EfficientNetB0,59.733,4.846,59.733,21.6,97.867,0.295,0.784,600,5
+masked + global calibration,daylight,Fine-tuned EfficientNetB0,54.333,3.028,54.333,8.667,100.0,0.203,0.808,300,5
+masked + global calibration,lamp,Fine-tuned EfficientNetB0,65.133,6.842,65.133,34.533,95.733,0.38,0.81,300,5
+masked + global calibration,all,Fine-tuned MobileNetV2,55.6,6.63,55.6,11.467,99.733,0.219,0.861,600,5
+masked + global calibration,daylight,Fine-tuned MobileNetV2,52.8,3.664,52.8,5.6,100.0,0.15,0.894,300,5
+masked + global calibration,lamp,Fine-tuned MobileNetV2,58.4,9.613,58.4,17.333,99.467,0.276,0.876,300,5
+masked + global calibration,all,Fine-tuned ResNet50,52.0,1.467,52.0,4.0,100.0,0.131,0.882,600,5
+masked + global calibration,daylight,Fine-tuned ResNet50,50.4,0.435,50.4,0.8,100.0,0.048,0.891,300,5
+masked + global calibration,lamp,Fine-tuned ResNet50,53.6,2.597,53.6,7.2,100.0,0.179,0.907,300,5
+masked + global calibration,all,Grayscale+EfficientNetB0+SVM,57.467,3.355,57.467,15.467,99.467,0.272,0.796,600,5
+masked + global calibration,daylight,Grayscale+EfficientNetB0+SVM,55.467,2.523,55.467,10.933,100.0,0.236,0.803,300,5
+masked + global calibration,lamp,Grayscale+EfficientNetB0+SVM,59.467,4.227,59.467,20.0,98.933,0.305,0.794,300,5
+masked + global calibration,all,Grayscale+MobileNetV2+SVM,70.8,2.32,70.8,80.933,60.667,0.426,0.816,600,5
+masked + global calibration,daylight,Grayscale+MobileNetV2+SVM,70.133,1.924,70.133,76.4,63.867,0.407,0.802,300,5
+masked + global calibration,lamp,Grayscale+MobileNetV2+SVM,71.467,3.33,71.467,85.467,57.467,0.448,0.836,300,5
+masked + global calibration,all,Grayscale+ResNet50+SVM,63.867,3.843,63.867,93.6,34.133,0.352,0.742,600,5
+masked + global calibration,daylight,Grayscale+ResNet50+SVM,62.4,2.9,62.4,90.667,34.133,0.31,0.699,300,5
+masked + global calibration,lamp,Grayscale+ResNet50+SVM,65.333,5.044,65.333,96.533,34.133,0.397,0.783,300,5
+masked + global calibration,all,RGB+EfficientNetB0+SVM,70.3,2.498,70.3,44.667,95.933,0.476,0.831,600,5
+masked + global calibration,daylight,RGB+EfficientNetB0+SVM,66.933,3.825,66.933,35.067,98.8,0.441,0.855,300,5
+masked + global calibration,lamp,RGB+EfficientNetB0+SVM,73.667,1.394,73.667,54.267,93.067,0.518,0.824,300,5
+masked + global calibration,all,RGB+EfficientNetB0+SVM + augmentation,72.4,2.54,72.4,47.267,97.533,0.519,0.851,600,5
+masked + global calibration,daylight,RGB+EfficientNetB0+SVM + augmentation,68.067,3.235,68.067,36.533,99.6,0.466,0.847,300,5
+masked + global calibration,lamp,RGB+EfficientNetB0+SVM + augmentation,76.733,1.949,76.733,58.0,95.467,0.579,0.866,300,5
+masked + global calibration,all,RGB+MobileNetV2+SVM,71.533,2.509,71.533,65.533,77.533,0.438,0.776,600,5
+masked + global calibration,daylight,RGB+MobileNetV2+SVM,72.067,3.031,72.067,54.667,89.467,0.476,0.797,300,5
+masked + global calibration,lamp,RGB+MobileNetV2+SVM,71.0,2.392,71.0,76.4,65.6,0.428,0.773,300,5
+masked + global calibration,all,RGB+ResNet50+SVM,65.167,4.958,65.167,96.067,34.267,0.386,0.785,600,5
+masked + global calibration,daylight,RGB+ResNet50+SVM,66.0,6.16,66.0,94.4,37.6,0.391,0.779,300,5
+masked + global calibration,lamp,RGB+ResNet50+SVM,64.333,3.937,64.333,97.733,30.933,0.383,0.804,300,5
+masked + per-lighting calibration,all,Fine-tuned EfficientNetB0,60.967,4.681,60.967,24.067,97.867,0.321,0.791,600,5
+masked + per-lighting calibration,daylight,Fine-tuned EfficientNetB0,53.667,2.614,53.667,7.333,100.0,0.186,0.806,300,5
+masked + per-lighting calibration,lamp,Fine-tuned EfficientNetB0,68.267,7.017,68.267,40.8,95.733,0.437,0.838,300,5
+masked + per-lighting calibration,all,Fine-tuned MobileNetV2,56.0,6.628,56.0,12.4,99.6,0.229,0.847,600,5
+masked + per-lighting calibration,daylight,Fine-tuned MobileNetV2,52.133,3.288,52.133,4.267,100.0,0.123,0.889,300,5
+masked + per-lighting calibration,lamp,Fine-tuned MobileNetV2,59.867,10.018,59.867,20.533,99.2,0.307,0.885,300,5
+masked + per-lighting calibration,all,Fine-tuned ResNet50,53.433,2.006,53.433,6.867,100.0,0.18,0.853,600,5
+masked + per-lighting calibration,daylight,Fine-tuned ResNet50,50.2,0.298,50.2,0.4,100.0,0.028,0.891,300,5
+masked + per-lighting calibration,lamp,Fine-tuned ResNet50,56.667,3.887,56.667,13.333,100.0,0.256,0.916,300,5
+masked + per-lighting calibration,all,Grayscale+EfficientNetB0+SVM,57.467,3.112,57.467,15.467,99.467,0.272,0.797,600,5
+masked + per-lighting calibration,daylight,Grayscale+EfficientNetB0+SVM,56.0,2.173,56.0,12.133,99.867,0.248,0.807,300,5
+masked + per-lighting calibration,lamp,Grayscale+EfficientNetB0+SVM,58.933,4.065,58.933,18.8,99.067,0.296,0.79,300,5
+masked + per-lighting calibration,all,Grayscale+MobileNetV2+SVM,70.667,2.258,70.667,80.867,60.467,0.423,0.815,600,5
+masked + per-lighting calibration,daylight,Grayscale+MobileNetV2+SVM,70.2,1.994,70.2,77.6,62.8,0.41,0.806,300,5
+masked + per-lighting calibration,lamp,Grayscale+MobileNetV2+SVM,71.133,3.412,71.133,84.133,58.133,0.438,0.827,300,5
+masked + per-lighting calibration,all,Grayscale+ResNet50+SVM,63.967,3.918,63.967,93.467,34.467,0.354,0.738,600,5
+masked + per-lighting calibration,daylight,Grayscale+ResNet50+SVM,62.867,3.731,62.867,91.467,34.267,0.324,0.708,300,5
+masked + per-lighting calibration,lamp,Grayscale+ResNet50+SVM,65.067,4.399,65.067,95.467,34.667,0.385,0.768,300,5
+masked + per-lighting calibration,all,RGB+EfficientNetB0+SVM,69.733,2.397,69.733,43.467,96.0,0.468,0.832,600,5
+masked + per-lighting calibration,daylight,RGB+EfficientNetB0+SVM,66.4,3.419,66.4,34.0,98.8,0.433,0.852,300,5
+masked + per-lighting calibration,lamp,RGB+EfficientNetB0+SVM,73.067,1.657,73.067,52.933,93.2,0.51,0.824,300,5
+masked + per-lighting calibration,all,RGB+EfficientNetB0+SVM + augmentation,72.167,2.547,72.167,47.067,97.267,0.514,0.85,600,5
+masked + per-lighting calibration,daylight,RGB+EfficientNetB0+SVM + augmentation,68.467,2.996,68.467,37.467,99.467,0.471,0.846,300,5
+masked + per-lighting calibration,lamp,RGB+EfficientNetB0+SVM + augmentation,75.867,2.28,75.867,56.667,95.067,0.562,0.863,300,5
+masked + per-lighting calibration,all,RGB+MobileNetV2+SVM,70.6,2.479,70.6,64.667,76.533,0.419,0.766,600,5
+masked + per-lighting calibration,daylight,RGB+MobileNetV2+SVM,72.067,3.086,72.067,53.733,90.4,0.48,0.799,300,5
+masked + per-lighting calibration,lamp,RGB+MobileNetV2+SVM,69.133,2.206,69.133,75.6,62.667,0.391,0.755,300,5
+masked + per-lighting calibration,all,RGB+ResNet50+SVM,64.467,4.719,64.467,95.933,33.0,0.373,0.761,600,5
+masked + per-lighting calibration,daylight,RGB+ResNet50+SVM,67.667,5.568,67.667,93.867,41.467,0.419,0.788,300,5
+masked + per-lighting calibration,lamp,RGB+ResNet50+SVM,61.267,3.968,61.267,98.0,24.533,0.329,0.759,300,5

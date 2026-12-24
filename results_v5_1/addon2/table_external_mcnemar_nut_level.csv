@@ -1,0 +1,21 @@
+comparison,seed,n_nuts,hybrid_nut_acc_%,other_nut_acc_%,hybrid_only_correct,other_only_correct,p_exact,p_holm
+RGB+EfficientNetB0+SVM vs Fine-tuned MobileNetV2,42,300,53.6667,53.3333,16,15,1.0,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned MobileNetV2,0,300,56.0,58.6667,58,66,0.5298,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned MobileNetV2,123,300,54.6667,57.3333,14,22,0.243,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned MobileNetV2,7,300,52.0,52.6667,6,8,0.7905,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned MobileNetV2,2025,300,55.0,53.6667,14,10,0.5413,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned EfficientNetB0,42,300,53.6667,52.0,19,14,0.4869,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned EfficientNetB0,0,300,56.0,52.6667,32,22,0.2203,0.8813
+RGB+EfficientNetB0+SVM vs Fine-tuned EfficientNetB0,123,300,54.6667,53.3333,51,47,0.762,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned EfficientNetB0,7,300,52.0,51.0,10,7,0.6291,1.0
+RGB+EfficientNetB0+SVM vs Fine-tuned EfficientNetB0,2025,300,55.0,47.3333,47,24,0.0086,0.0428
+RGB+EfficientNetB0+SVM vs Fine-tuned ResNet50,42,300,53.6667,68.0,19,62,0.0,0.0
+RGB+EfficientNetB0+SVM vs Fine-tuned ResNet50,0,300,56.0,66.6667,35,67,0.002,0.004
+RGB+EfficientNetB0+SVM vs Fine-tuned ResNet50,123,300,54.6667,53.0,12,7,0.3593,0.3593
+RGB+EfficientNetB0+SVM vs Fine-tuned ResNet50,7,300,52.0,78.6667,14,94,0.0,0.0
+RGB+EfficientNetB0+SVM vs Fine-tuned ResNet50,2025,300,55.0,67.0,24,60,0.0001,0.0003
+RGB+EfficientNetB0+SVM vs RGB+EfficientNetB0+SVM + augmentation,42,300,53.6667,54.0,4,5,1.0,1.0
+RGB+EfficientNetB0+SVM vs RGB+EfficientNetB0+SVM + augmentation,0,300,56.0,53.6667,11,4,0.1185,0.2369
+RGB+EfficientNetB0+SVM vs RGB+EfficientNetB0+SVM + augmentation,123,300,54.6667,57.3333,3,11,0.0574,0.1721
+RGB+EfficientNetB0+SVM vs RGB+EfficientNetB0+SVM + augmentation,7,300,52.0,54.6667,0,8,0.0078,0.0391
+RGB+EfficientNetB0+SVM vs RGB+EfficientNetB0+SVM + augmentation,2025,300,55.0,58.3333,3,13,0.0213,0.0851

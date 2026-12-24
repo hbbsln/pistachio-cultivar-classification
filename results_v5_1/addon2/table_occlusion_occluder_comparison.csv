@@ -1,0 +1,4 @@
+occluder,n,frac_inside_mask_mean_%,frac_inside_mask_sd_%,mask_area_mean_%,pointing_game_%,wilcoxon_p_(inside>area)
+grey,319,48.456,24.9057,23.3877,74.2947,0.0
+black,319,71.2268,10.595,23.3877,89.9687,0.0
+blur,319,52.8194,12.1634,23.3877,74.6082,0.0

@@ -1,0 +1,31 @@
+set,model,seed,acc_%,ci95_low_%,ci95_high_%,n_images,n_nuts
+masked (no calibration),Fine-tuned EfficientNetB0,42,57.5,52.167,62.833,600,300
+masked (no calibration),Fine-tuned MobileNetV2,42,59.0,53.5,64.167,600,300
+masked (no calibration),Fine-tuned ResNet50,42,79.333,75.5,83.167,600,300
+masked (no calibration),Grayscale+EfficientNetB0+SVM,42,55.167,49.667,60.337,600,300
+masked (no calibration),Grayscale+MobileNetV2+SVM,42,64.667,59.667,69.504,600,300
+masked (no calibration),Grayscale+ResNet50+SVM,42,67.333,62.0,72.171,600,300
+masked (no calibration),RGB+EfficientNetB0+SVM,42,58.833,53.5,64.167,600,300
+masked (no calibration),RGB+EfficientNetB0+SVM + augmentation,42,58.833,53.5,64.167,600,300
+masked (no calibration),RGB+MobileNetV2+SVM,42,55.167,49.833,60.833,600,300
+masked (no calibration),RGB+ResNet50+SVM,42,79.833,75.667,84.167,600,300
+masked + global calibration,Fine-tuned EfficientNetB0,42,53.0,47.5,58.5,600,300
+masked + global calibration,Fine-tuned MobileNetV2,42,53.833,48.5,59.5,600,300
+masked + global calibration,Fine-tuned ResNet50,42,53.0,47.5,58.5,600,300
+masked + global calibration,Grayscale+EfficientNetB0+SVM,42,54.333,48.833,59.833,600,300
+masked + global calibration,Grayscale+MobileNetV2+SVM,42,71.0,66.996,75.333,600,300
+masked + global calibration,Grayscale+ResNet50+SVM,42,65.833,61.333,70.333,600,300
+masked + global calibration,RGB+EfficientNetB0+SVM,42,71.167,66.5,75.667,600,300
+masked + global calibration,RGB+EfficientNetB0+SVM + augmentation,42,70.0,65.167,74.5,600,300
+masked + global calibration,RGB+MobileNetV2+SVM,42,67.667,63.333,72.167,600,300
+masked + global calibration,RGB+ResNet50+SVM,42,69.333,64.667,73.833,600,300
+masked + per-lighting calibration,Fine-tuned EfficientNetB0,42,54.167,48.5,59.667,600,300
+masked + per-lighting calibration,Fine-tuned MobileNetV2,42,54.667,49.167,60.171,600,300
+masked + per-lighting calibration,Fine-tuned ResNet50,42,54.833,49.5,60.167,600,300
+masked + per-lighting calibration,Grayscale+EfficientNetB0+SVM,42,54.5,49.0,59.833,600,300
+masked + per-lighting calibration,Grayscale+MobileNetV2+SVM,42,70.667,66.5,75.167,600,300
+masked + per-lighting calibration,Grayscale+ResNet50+SVM,42,65.833,61.496,70.333,600,300
+masked + per-lighting calibration,RGB+EfficientNetB0+SVM,42,70.833,66.167,75.333,600,300
+masked + per-lighting calibration,RGB+EfficientNetB0+SVM + augmentation,42,70.167,65.333,74.667,600,300
+masked + per-lighting calibration,RGB+MobileNetV2+SVM,42,67.0,62.833,71.333,600,300
+masked + per-lighting calibration,RGB+ResNet50+SVM,42,68.333,63.667,73.0,600,300
